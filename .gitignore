@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+_pycache_/
+*.h5
+*.npy
+EuroSAT/
